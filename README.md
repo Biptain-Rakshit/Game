@@ -1,4 +1,4 @@
-🕹️ Endless Runner Game (Unity)
+🕹️ Cube Dash Game (Unity)
 
 A simple endless runner game inspired by titles like Subway Surfers, built using Unity and C#.
 The player controls a forward-moving object that collects cubes of a specific color to score points. The game ends if the player collides with any other object, and the highest score is displayed.
